@@ -1,0 +1,99 @@
+{
+  "experiences": [
+    {
+      "id": 1,
+      "company": "Goldman Sachs",
+      "logo": "https://logo.clearbit.com/goldmansachs.com",
+      "position": "Full Stack Engineering | Emerging Leaders",
+      "location": "Dallas/Remote, Texas",
+      "startDate": "October 2024",
+      "endDate": "January 2025",
+      "type": "Program",
+      "description": "Selected for the Goldman Sachs Emerging Leaders program, developing full-stack financial applications.",
+      "achievements": [
+        "Developed a Mutual Fund Investment Predictor, integrating Newton Analytics API (for beta values) and FRED API (for market data) using Java (Spring Boot) for backend and Angular for frontend",
+        "Presented the project showcasing expertise in RESTful API development, financial modeling, and full-stack engineering",
+        "Received mentorship from Goldman Sachs professionals on industry best practices",
+        "Enhanced problem-solving and system design skills through virtual sessions led by Goldman Sachs engineers"
+      ],
+      "technologies": ["Java", "Spring Boot", "Angular", "REST API", "Newton Analytics API", "FRED API"]
+    },
+    {
+      "id": 2,
+      "company": "Justice Farm General Services",
+      "logo": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=100&h=100&fit=crop",
+      "position": "Software Engineer Intern | Full Stack Development",
+      "location": "Remote, Ghana",
+      "startDate": "June 2024",
+      "endDate": "August 2024",
+      "type": "Internship",
+      "description": "Developed a full-stack e-commerce platform connecting farmers with customers.",
+      "achievements": [
+        "Developed a full-stack e-commerce platform using React for frontend and Django for backend, hosted on AWS",
+        "Integrated Mobile Money payment gateways for secure, seamless online transactions",
+        "Contributed to a 30% increase in sales for pilot farmers within the first two months",
+        "Leveraged AWS EC2 for hosting, S3 for file storage, and RDS for database management"
+      ],
+      "technologies": ["React", "Django", "AWS EC2", "AWS S3", "AWS RDS", "Mobile Money API"]
+    },
+    {
+      "id": 3,
+      "company": "Electricity Company of Ghana",
+      "logo": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=100&h=100&fit=crop",
+      "position": "Software Engineer Intern | Backend Team",
+      "location": "Accra, Ghana",
+      "startDate": "September 2021",
+      "endDate": "December 2021",
+      "type": "Internship",
+      "description": "Developed scalable backend applications for Ghana's national power utility.",
+      "achievements": [
+        "Developed scalable server-side applications using Python and Django, improving processing efficiency by 40%",
+        "Designed and managed SQL databases for 100,000+ users, optimizing complex queries to reduce execution time by 50%",
+        "Integrated RESTful APIs, enhancing front-end and back-end communication, improving data exchange reliability by 30%"
+      ],
+      "technologies": ["Python", "Django", "SQL", "REST API", "PostgreSQL"]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "Gustavus Adolphus College",
+      "logo": "https://images.unsplash.com/photo-1562774053-701939374585?w=100&h=100&fit=crop",
+      "degree": "Bachelor in Computer Science; Minor in Economics",
+      "field": "Computer Science",
+      "location": "Saint Peter, MN",
+      "startDate": "August 2023",
+      "endDate": "May 2027",
+      "gpa": "Dean's List",
+      "achievements": [
+        "Dean's List Honors",
+        "Research: Securing bank transactions with blockchain",
+        "Goldman Sachs Emerging Leader 2024",
+        "Gustavus Coding Club Tutor",
+        "Residential Assistant",
+        "Gustavus Technology Service Technical Support"
+      ],
+      "relevantCourses": [
+        "Data Structures",
+        "Algorithms",
+        "Web Programming",
+        "Object-Oriented Programming",
+        "Database Systems",
+        "Computer Systems",
+        "Discrete Maths",
+        "Artificial Intelligence",
+        "Probability & Statistics"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Fijai Church of Christ",
+      "title": "Church Management",
+      "image": "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?w=100&h=100&fit=crop",
+      "text": "Felix showcased impressive design and development expertise in creating the Fijai Church of Christ website. His work reflects a clear understanding of user experience, accessibility, and community engagement. The site's layout, navigation, and presentation of key church information highlight his attention to detail and ability to translate real-world organizational needs into an elegant digital platform.",
+      "linkedin": "#"
+    }
+  ]
+}

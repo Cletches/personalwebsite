@@ -1,0 +1,71 @@
+{
+  "name": "Felix Ofori",
+  "title": "Computer Science Student & Tech Entrepreneur",
+  "tagline": "Building tech that empowers people to create wealth and impact",
+  "email": "felixoforicl37@gmail.com",
+  "phone": "+15073045259",
+  "location": "Minneapolis, MN",
+  "calendar": "https://calendar.app.google/DdftagEcaHpFbuqEA",
+  "avatar": "/media/NER01558.jpg",
+  "resume": "/media/Felix_resume.pdf",
+  "social": {
+    "github": "https://github.com/Cletches",
+    "linkedin": "https://www.linkedin.com/in/felix-ofori-633471215/",
+    "instagram": "https://www.instagram.com/_felix_ofori/",
+    "youtube": "https://www.youtube.com/@TechWalletorg"
+  },
+  "bio": {
+    "short": "Tech entrepreneur building systems that create opportunity and impact. Creator of TechWallet and founder of KabaHub.",
+    "long": "I'm Felix Ofori, a tech entrepreneur with a deep passion for building systems that create opportunity and impact. My journey started in finance — analyzing how money moves — and evolved into technology, where I now build the tools that move it.\n\nI'm the creator of TechWallet, a digital brand focused on empowering young people to understand technology, wealth, and self-growth, and the founder of KabaHub, a CRM platform designed to help small and growing businesses manage relationships, sales, and automation with ease.\n\nBeyond code, I'm a mentor at the Ckodon Foundation, and a Goldman Sachs Emerging Leader, combining leadership and technical execution to help others grow in both skill and confidence.\n\nI love solving complex problems, building scalable web systems, and teaching others to see technology not just as code — but as a tool for change.",
+    "mission": "I believe wealth starts where you are — with the right mindset, the right tools, and the courage to build."
+  },
+  "funFacts": [
+    "I built my first trading bot before I even opened a brokerage account.",
+    "I combined my background in finance and tech to create TechWallet, a brand focused on financial literacy through technology.",
+    "I treat coding like a strategy game — every bug is just another boss battle to win."
+  ],
+  "highlights": [
+    {
+      "icon": "FaBriefcase",
+      "title": "Goldman Sachs Emerging Leader",
+      "description": "Selected for 2024 Emerging Leaders program"
+    },
+    {
+      "icon": "FaCode",
+      "title": "Full Stack Developer",
+      "description": "Built production apps with React, Django, and AWS"
+    },
+    {
+      "icon": "FaUsers",
+      "title": "Community Leader",
+      "description": "Coding Club Tutor, Ckodon Mentor, RA"
+    },
+    {
+      "icon": "FaGraduationCap",
+      "title": "Dean's List Honors",
+      "description": "CS Major with Economics Minor at Gustavus"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2024-2025",
+      "title": "Goldman Sachs Emerging Leaders",
+      "description": "Full Stack Engineering program"
+    },
+    {
+      "year": "2024",
+      "title": "Justice Farm Internship",
+      "description": "Built e-commerce platform with 30% sales increase"
+    },
+    {
+      "year": "2023",
+      "title": "Started at Gustavus",
+      "description": "Began Computer Science degree"
+    },
+    {
+      "year": "2021",
+      "title": "ECG Internship",
+      "description": "Backend development for 100K+ users"
+    }
+  ]
+}

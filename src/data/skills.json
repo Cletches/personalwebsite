@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "name": "Languages",
+      "icon": "FaCode",
+      "skills": [
+        { "name": "Python", "level": 90, "icon": "FaPython" },
+        { "name": "JavaScript", "level": 88, "icon": "SiJavascript" },
+        { "name": "HTML/CSS", "level": 90, "icon": "FaHtml5" },
+        { "name": "SQL", "level": 85, "icon": "SiPostgresql" },
+        { "name": "Java", "level": 85, "icon": "FaJava" },
+        { "name": "C", "level": 80, "icon": "SiC" },
+        { "name": "PHP", "level": 78, "icon": "SiPhp" },
+        { "name": "Swift", "level": 75, "icon": "SiSwift" },
+        { "name": "Angular", "level": 80, "icon": "SiAngular" }
+      ]
+    },
+    {
+      "name": "Frameworks & Tools",
+      "icon": "FaTools",
+      "skills": [
+        { "name": "ReactJS", "level": 88, "icon": "FaReact" },
+        { "name": "NodeJS", "level": 85, "icon": "FaNodeJs" },
+        { "name": "Django", "level": 88, "icon": "SiDjango" },
+        { "name": "PyTorch", "level": 78, "icon": "SiPytorch" },
+        { "name": "Git/GitHub", "level": 90, "icon": "FaGitAlt" },
+        { "name": "TDX", "level": 75, "icon": "FaServer" },
+        { "name": "Agile", "level": 82, "icon": "SiJira" },
+        { "name": "Flutter", "level": 72, "icon": "SiFlutter" },
+        { "name": "IntelliJ", "level": 80, "icon": "SiIntellijidea" }
+      ]
+    },
+    {
+      "name": "Technologies/Methodologies",
+      "icon": "FaCloud",
+      "skills": [
+        { "name": "AWS", "level": 85, "icon": "FaAws" },
+        { "name": "Google Cloud", "level": 75, "icon": "SiGooglecloud" },
+        { "name": "MongoDB", "level": 78, "icon": "SiMongodb" },
+        { "name": "Slack", "level": 85, "icon": "SiSlack" },
+        { "name": "REST API", "level": 90, "icon": "FaServer" }
+      ]
+    }
+  ],
+  "certifications": []
+}
