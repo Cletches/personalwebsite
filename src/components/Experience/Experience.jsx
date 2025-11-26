@@ -329,7 +329,7 @@ const Experience = () => {
         {/* Download resume button */}
         <div className="text-center">
           <Button
-            href={personalData.resume}
+            href={process.env.PUBLIC_URL + personalData.resume}
             target="_blank"
             rel="noopener noreferrer"
             variant="primary"

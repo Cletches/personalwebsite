@@ -60,7 +60,7 @@ const Hero = () => {
         >
           <div className="relative inline-block">
             <img
-              src={personalData.avatar}
+              src={process.env.PUBLIC_URL + personalData.avatar}
               alt={personalData.name}
               className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-white dark:border-gray-800 shadow-2xl"
             />
@@ -125,7 +125,7 @@ const Hero = () => {
           <Button
             variant="secondary"
             size="lg"
-            href={personalData.resume}
+            href={process.env.PUBLIC_URL + personalData.resume}
             icon={<FaDownload />}
             target="_blank"
             rel="noopener noreferrer"
